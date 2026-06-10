@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Waste AI System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>AI Food Waste Prediction System</h1>
+  <p>
+  This project supports UN Sustainable Development Goal 12:
+  Responsible Consumption and Production. It helps reduce food
+  waste by predicting surplus food and providing recommendations.
+</p>
+
+  <div class="container">
+
+    <label>Food Quantity (kg):</label>
+    <input type="number" id="foodQty">
+
+    <label>Event Type:</label>
+    <select id="eventType">
+      <option value="home">Home</option>
+      <option value="hotel">Hotel</option>
+      <option value="event">Event</option>
+    </select>
+
+    <button onclick="predictWaste()">Predict Waste</button>
+
+    <h2 id="result"></h2>
+    <div class="donation">
+  <h3>Food Donation Recommendation</h3>
+  <p>
+    If excess food is predicted, users are encouraged to donate it
+    to NGOs, shelters, orphanages, or community food banks.
+  </p>
+</div>
+<div class="sdg-info">
+  <h3>About SDG 12</h3>
+  <p>
+    Sustainable Development Goal 12 focuses on responsible consumption
+    and production. It aims to reduce waste, improve resource efficiency,
+    and promote sustainable lifestyles.
+  </p>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+  <footer>
+  <p>SDG 12 Project | AI-Based Food Waste Prediction System</p>
+  <p>Developed by Gayathri</p>
+</footer>
+
+</body>
+</html>
